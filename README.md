@@ -1,68 +1,85 @@
-<div align="center">
-
-<!-- Animated Typing SVG Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=000000&section=header&reversal=true&text=%3E_++Hello+I%27m+Saiansh%21&textBg=false&fontColor=FFFFFF&fontSize=70&fontAlign=50&fontAlignY=40&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" />
+<div data-importer="image" align="center">
+  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
 </div>
 
-<p align="center">
-  <em>A curious cybersecurity student focused on detection, defense, and understanding how things work under the hood. <br/>
-    Not a master yet, just enjoying the learning process.</em>
-</p>
+###
 
+<h1 data-importer="text" align="center">Hello! Saiansh here, Nice to Meet You :) </h1>
+
+###
+
+<h3 data-importer="text" align="center">👩‍💻 whoami?</h3>
+
+###
+
+<p data-importer="text" align="center">I'm a cybersecurity student currently navigating the vast world of Information Security with a specific interest in Blue Teaming and Defensive security. <br><br>When I'm not in a lab environment, you can usually find me tinkering with Linux systems, as I'm currently daily-driving Fedora Silverblue with a Niri compositor setup, sometimes experimenting with IoT microcontrollers via ArduinoIDE, and also optimizing my Kindle E-Reader with plugins!</p>
+
+###
+
+<div data-importer="socials" align="center">
+  <a href="https://www.linkedin.com/in/saiansh-nair/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=Saiansh%20Nair&color=blue&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=Saiansh&color=black&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="tryhackme logo"  />
+  <a href="https://www.twitch.tv/100wcharge" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=100wcharge&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
+  </a>
+  <a href="https://open.spotify.com/user/c4k58n32yutnulcgggmhv0oxq?si=6b1474f21f324fb0" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Spotify&logo=spotify&label=100wcharge&color=000000&logoColor=1DB954&labelColor=&style=for-the-badge" height="25" alt="spotify logo"  />
+  </a>
+  <a href="https://x.com/svn3553" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=x&logo=x&label=svn3553&color=black&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+  </a>
 </div>
 
-<br />
+###
 
-# whoami?
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=SaianshVN.SaianshVN&right_color=yellow&left_text=Page%20Visitors"  />
+</div>
 
-I'm a cybersecurity student currently navigating the vast world of infosec with a specific interest in **Blue Teaming** and defensive security. When I'm not in a lab environment, you can usually find me tinkering with Linux systems — currently daily-driving **Fedora Silverblue** with a **Niri** compositor setup — or experimenting with IoT microcontrollers. 
+###
 
-- Pursuing **BCA in Cybersecurity** 
-- Exploring everything from **defensive security** to learning **immutable Linux filesystems**
+<h3 data-importer="text" align="left"> 📝 What I'm Doing Currently</h3>
 
-<br />
+###
 
-## Learning Roadmap & Progress
+<p data-importer="text" align="left">1. I'm pursuing BCA in Cybersecurity as of now.<br><br>2. Exploring everything from defensive security to learning the process of how Linux machines function.<br><br>3. Blue Teaming Fundamentals & Detection.<br><br>4. Hardware / IoT Security Exploration.<br><br>5. Learning the above from the TryHackMe platform.</p>
 
-As a student, I prefer tracking my progress rather than claiming mastery. Here is a preview of my current learning journey:
+###
+<br clear="both">
 
-### **TryHackMe Journey (Active)** <br/>
-Maintained a consistent **180+ day continuous learning streak** covering network scanning, recon, and foundational defensive concepts. 
+<h3 data-importer="text" align="center">🛠 Decent Knowledge of the following</h3>
 
-### **Knowledge Areas** <br/>
-1) Blue Teaming Fundamentals & Detection <br/>
-<progress value="65" max="100" style="width: 300px;"></progress>
+###
 
-2) Linux System Administration & Customization <br/>
-<progress value="80" max="100" style="width: 300px;"></progress>
+<div data-importer="techs" align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
+</div>
 
+###
+<br>
 
-3) Hardware / IoT Security Exploration <br/>
-<progress value="45" max="100" style="width: 300px;"></progress>
+<h3 data-importer="text" align="center">💻 My TryHackMe Profile and Daily Streak</h3>
 
-<br />
+###
 
-## Tech Stack & Tools
+<div data-importer="image" align="center">
+<img width="1613" height="2046" alt="Screenshot 2026-12-17 at 18-20-12 TryHackMe Saiansh" src="https://github.com/user-attachments/assets/fee934a5-b9d6-4778-a3a3-c790131f2418" />
+</div>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Fedora-2F4153?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-green?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Nmap-007ba7?style=for-the-badge&logo=nmap&logoColor=black" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-ffffff?style=for-the-badge&logo=wireshark&logoColor=blue" alt="Wireshark" />
-</p>
+###
 
-<br />
+<br clear="both">
 
-## TryHackMe
-
-<img width="906" height="517" alt="Screenshot from 2026-07-21 23-47-43" src="https://github.com/user-attachments/assets/f38ab01c-790e-4fe8-b281-4d8b42171763" />
-
-<br />
-
-## Pinned Projects & Experience
+<h3 data-importer="text" align="center">📂 Projects And Experiences</h3>
+<br>
 
 | Project / Role | Description | Tech / Focus |
 | :--- | :--- | :--- |
@@ -70,18 +87,25 @@ Maintained a consistent **180+ day continuous learning streak** covering network
 | **1M1B Green Internship** | Completed partnership with AICTE and Salesforce, developing a green habit tracker project. | `Development`, `Sustainability` |
 | **Homelab & Configs** | Ongoing documentation of my immutable Linux configurations, Niri tiling manager setups, and device jailbreaking notes. | `Linux`, `Wayland`, `Tinkering` |
 
-<br />
+###
 
-## GitHub Stats
+<br clear="both">
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SaianshVN&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=swift" alt="GitHub Stats" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=SaianshVN&langs_count=8&theme=swift" alt="Top Languages" />
+<h3 data-importer="text" align="center"> :octocat: Progress on GitHub, yet :D</h3>
+
+###
+
+<br clear="both">
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=SaianshVN&locale=en&mode=daily&theme=moltack&hide_border=true&border_radius=5&date_format=j%20M%5B%20Y%5D&order=3" height="220" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/SaianshVN/SaianshVN/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=moltack&hide_border=true&order=2" height="250" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/SaianshVN/SaianshVN/activity-graph-output/activity-graph.svg?theme=minimal&area=true&hide_border=false&hide_title=false" height="150" alt="activity-graph graph"  />
+  <img src="https://raw.githubusercontent.com/SaianshVN/SaianshVN/trophy-output/trophy.svg?theme=flat&no-bg=true&no-frame=true&column=5&margin-w=0" height="150" alt="trophy graph"  />
 </div>
 
-<br/>
+###
 
-<div align="center">
-  <sub><i>"The only true wisdom is in knowing you know nothing."</i></sub>
-</div>
+<p data-importer="text" align="left"></p>
+
+###
