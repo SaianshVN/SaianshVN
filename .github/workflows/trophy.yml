@@ -20,6 +20,15 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Verify PROFILE_STATS_TOKEN
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_STATS_TOKEN" ]; then
+            echo "::error::Missing repository secret PROFILE_STATS_TOKEN. Create a classic PAT with public_repo and read:user, then add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
       - name: Generate trophy.svg
         uses: soulteary/github-profile-trophy-action@v1
         with:
