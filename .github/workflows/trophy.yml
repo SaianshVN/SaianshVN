@@ -1,4 +1,3 @@
-
 name: Generate Trophy Card
 
 on:
@@ -22,16 +21,11 @@ jobs:
 
     steps:
       - name: Generate trophy.svg
-        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        uses: soulteary/github-profile-trophy-action@v1
         with:
-          username: ${{ github.repository_owner }}
-          file: dist/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          theme: flat
-          max-cols: 5
-          margin-width: 0
-          no-background: true
-          no-frame: true
+          options: 'username=${{ github.repository_owner }}&theme=flat&column=5&margin-w=0&no-bg=true&no-frame=true'
+          path: dist/trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Deploy trophy.svg to trophy-output branch
         uses: crazy-max/ghaction-github-pages@v5.1.0
