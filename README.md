@@ -1,6 +1,5 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<img width="1440" height="450" alt="Profile banner(5)" src="https://github.com/user-attachments/assets/1ad2db6a-c9fc-48fc-a550-e0846d364aa3" />
+
 
 ###
 
@@ -34,11 +33,11 @@
 
 ###
 
-<h3 data-importer="text" align="left"> 📝 What I'm Doing Currently</h3>
+<h3 data-importer="text" align="center"> 📝 What I'm Doing Currently</h3>
 
 ###
 
-<p data-importer="text" align="left">1. I'm pursuing BCA in Cybersecurity as of now.<br><br>2. Exploring everything from defensive security to learning the process of how Linux machines function.<br><br>3. Blue Teaming Fundamentals & Detection.<br><br>4. Hardware / IoT Security Exploration.<br><br>5. Learning the above from the TryHackMe platform.</p>
+<p data-importer="text" align="center">1. I'm pursuing BCA in Cybersecurity as of now.<br><br>2. Exploring everything from defensive security to learning the process <br> of how Linux machines function.<br><br>3. Blue Teaming Fundamentals & Detection.<br><br>4. Hardware / IoT Security Exploration.<br><br>5. Learning the above from the TryHackMe platform.</p>
 
 ###
 <br clear="both">
