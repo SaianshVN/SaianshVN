@@ -34,12 +34,6 @@
 
 ###
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=SaianshVN.SaianshVN&right_color=yellow&left_text=Page%20Visitors"  />
-</div>
-
-###
-
 <h3 data-importer="text" align="left"> 📝 What I'm Doing Currently</h3>
 
 ###
