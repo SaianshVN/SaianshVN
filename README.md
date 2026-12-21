@@ -11,7 +11,7 @@
 
 ###
 
-<p data-importer="text" align="center">I'm a cybersecurity student currently navigating the vast world of Information Security with a specific interest in Blue Teaming and Defensive security. <br><br>When I'm not in a lab environment, you can usually find me tinkering with Linux systems, as I'm currently daily-driving Fedora Silverblue with a Niri compositor setup, sometimes experimenting with IoT microcontrollers via ArduinoIDE, and also optimizing my Kindle E-Reader with plugins!</p>
+<p data-importer="text" align="center">Going into the foundation of an issue in order to rectify it, that's what I do; It defines my username, <i><b>IntoTheBasiliq</b></i>, which directly means "Into the Foundation/Basilik". This mindset helps me prevent creating assumptions, thereby making decisions backed up by the actual information available, saving both time and effort. <br> <br>When I'm not in a lab environment, you can usually find me tinkering with Linux systems, as I'm currently daily-driving Fedora Silverblue with a Niri compositor setup, sometimes experimenting with IoT microcontrollers via ArduinoIDE, and also optimizing my Kindle E-Reader with plugins!</p>
 
 ###
 
